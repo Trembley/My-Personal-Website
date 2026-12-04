@@ -1,0 +1,1 @@
+Open index.html in a browser. Each section and topic has its own HTML file. Edit topic pages to add your notes, problems, or PDF links. Copy PDFs into the relevant folder. Publish the entire folder to GitHub Pages. Review resume.pdf before publishing; it contains the original professional experience and contact details. Empty topic pages are placeholders.
